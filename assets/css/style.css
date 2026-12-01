@@ -68,6 +68,7 @@ nav a:hover{color:var(--accent)}
 .form-success{color:green}
 .form-error{color:#b91c1c}
 @media(max-width:700px){
+  .container{padding:1rem 1.25rem}
   .site-header .container{flex-direction:column;align-items:stretch;gap:.5rem}
   .logo{max-width:100%;font-size:.95rem}
   nav{display:flex;flex-wrap:wrap;gap:.25rem .85rem}
@@ -84,7 +85,7 @@ nav a:hover{color:var(--accent)}
   .contact-info{order:2}
 }
 @media(max-width:380px){
-  .container{padding:.75rem}
+  .container{padding:.75rem 1rem}
   .hero-image{width:27%;flex-basis:27%;min-width:76px}
   .hero-content{padding:1.25rem .6rem}
   .hero-content h1{font-size:1.35rem}
